@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Knife Cost Calculator</title>
+</head>
+<body>
+
+<h2>Knife Cost Calculator</h2>
+
+<input type="number" id="knives" placeholder="How many knives?" />
+<button onclick="calculate()">Calculate</button>
+
+<p id="result"></p>
+
+<script>
+function calculate() {
+  let knives = document.getElementById("knives").value;
+  let price = 10;
+  let cycles = 15;
+
+  let total = knives * price * cycles;
+
+  document.getElementById("result").innerText =
+    "Over 30 years, you’ll waste $" + total;
+}
+</script>
+
+</body>
+</html>
